@@ -1,6 +1,6 @@
 <!-- @format -->
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -10,23 +10,28 @@
   <body>
     <!-- HEADER -->
     <header>
-      <h1>Welcome to <mark>TuteDude</mark></h1>
+      <h1>🌮Welcome to <mark>TuteDude</mark>🌮</h1>
 
-      <p>Learn <strong>HTML</strong> in a <em>simple and practical</em> way.</p>
-
-      <nav>
-        <a href="#about">About</a> | <a href="#menu">Menu</a> |
-        <a href="#trivia">Trivia</a> | <a href="#extras">Extras</a> |
-        <a href="#feedback">Feedback</a>
-      </nav>
+      <p>
+        <i>A project designed by <strong>TuteDude</strong> to learn HTML</i>
+      </p>
+      <p>Best TuteDude in town since 2021</p>
+      <ul>
+        <li><a href="#about">About TD</a></li>
+        <li><a href="#menu">Our Menu</a></li>
+        <li><a href="#extras">Extras</a></li>
+        <li><a href="#trivia"> TacoTrivia</a></li>
+        <li><a href="#feedback">Feedback Form</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
 
       <figure>
         <img
-          src="https://img.freepik.com/free-vector/flat-twitter-header-template-back-school-season_23-2150646096.jpg?t=st=1766633666~exp=1766637266~hmac=24670345bc92667da2f0aefe78fe79cf4108636846430d39526039b03144ca2c"
+          src="https://images.shiksha.com/mediadata/images/articles/1739779901phpxOdKq8.jpeg"
           width="300px"
           alt="Learning Banner"
         />
-        <figcaption>Start your web development journey with us</figcaption>
+        <figcaption>TuteDude and a Drink</figcaption>
       </figure>
     </header>
 
@@ -36,79 +41,191 @@
     <main>
       <!-- ABOUT SECTION -->
       <section id="about">
-        <h2>About TuteDude</h2>
+        <h2>About <abbr title="">TD</abbr></h2>
 
         <article>
           <p>
-            <abbr title="TuteDude Learning Platform">TLP</abbr> is an online
-            platform launched in <time datetime="2020">2020</time> to help
-            students learn <strong>web development</strong>.
+            <abbr title="TuteDude Learning Platform">TD</abbr> was founded in
+            <time datetime="2021">2021.</time> This demo project was created by
+            <strong>TuteDude</strong> for learning all major HTML tags 🌮.
           </p>
         </article>
 
-        <blockquote>
-          "Learning to code is learning to create."
-          <cite>– Vipin Kushwaha</cite>
-        </blockquote>
+        <p>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Level up your career with expert
+          mentorship & internship for FREE
+        </p>
       </section>
 
       <hr />
 
       <!-- MENU SECTION -->
       <section id="menu">
-        <h2>Course Menu</h2>
-
-        <table border="1">
+        <h2>Our Menu</h2>
+        <caption>
+          <b
+            >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TuteDude
+            Complete Taco Menu</b
+          >
+        </caption>
+        <table border="1" cellspacing="0" cellpadding="6" width="50%">
+          <!-- TABLE HEAD -->
           <thead>
             <tr>
-              <th>Course</th>
-              <th>Duration</th>
-              <th>Details</th>
+              <th rowspan="2">Category</th>
+              <th rowspan="2">Type</th>
+              <th colspan="2">Small Portion</th>
+              <th colspan="2">Large Portion</th>
+            </tr>
+            <tr>
+              <th>Qty</th>
+              <th>Price</th>
+              <th>Qty</th>
+              <th>Price</th>
             </tr>
           </thead>
 
+          <!-- TABLE BODY -->
           <tbody>
+            <!-- TUTEDUDE : CRUNCHY -->
             <tr>
-              <td>HTML Basics</td>
-              <td>4 Weeks</td>
+              <td rowspan="3"><b>TuteDude</b></td>
+              <td>Crunchy (Beef)</td>
+              <td>1</td>
+              <td>$1.50</td>
+              <td>3</td>
+              <td>$3.25</td>
+            </tr>
+
+            <tr>
+              <td>Crunchy (Chicken)</td>
+              <td>1</td>
+              <td>$1.75</td>
+              <td>3</td>
+              <td>$3.50</td>
+            </tr>
+
+            <tr>
               <td>
-                <table border="1">
+                Crunchy (Veggie)
+                <br /><br />
+                <i>Nutrition Info</i>
+                <table border="1" cellspacing="0" cellpadding="4">
                   <tr>
-                    <td>Tags</td>
-                    <td>Forms</td>
+                    <th>Nutrient</th>
+                    <th>Value</th>
                   </tr>
                   <tr>
-                    <td>Tables</td>
-                    <td>Media</td>
+                    <td>Calories</td>
+                    <td>150 kcal</td>
+                  </tr>
+                  <tr>
+                    <td>Protein</td>
+                    <td>5 g</td>
+                  </tr>
+                  <tr>
+                    <td>Fiber</td>
+                    <td>4 g</td>
                   </tr>
                 </table>
               </td>
+              <td>1</td>
+              <td>$1.25</td>
+              <td>3</td>
+              <td>$3.00</td>
+            </tr>
+
+            <!-- SOFT TUTEDUDE -->
+            <tr>
+              <td rowspan="2"><b>Soft TuteDude</b></td>
+              <td>Soft (Beef)</td>
+              <td>2</td>
+              <td>$3.50</td>
+              <td>4</td>
+              <td>$6.50</td>
             </tr>
 
             <tr>
-              <td>CSS</td>
-              <td>6 Weeks</td>
-              <td>Styling & Layout</td>
+              <td>Soft (Veggie)</td>
+              <td>2</td>
+              <td>$3.00</td>
+              <td>4</td>
+              <td>$5.50</td>
+            </tr>
+
+            <!-- COMBOS -->
+            <tr>
+              <td rowspan="2"><b>Combos</b></td>
+              <td>2 Crunchy + Drink</td>
+              <td colspan="2">$4.50</td>
+              <td colspan="2">N/A</td>
+            </tr>
+
+            <tr>
+              <td>
+                2 Soft + Drink
+                <br /><br />
+                <i>Combo Meals Nutrition Facts</i>
+                <table border="1" cellspacing="0" cellpadding="4">
+                  <tr>
+                    <th>Item</th>
+                    <th>Calories</th>
+                    <th>Sugar</th>
+                  </tr>
+                  <tr>
+                    <td>Soft Taco</td>
+                    <td>200 kcal</td>
+                    <td>2 g</td>
+                  </tr>
+                  <tr>
+                    <td>Drink</td>
+                    <td>120 kcal</td>
+                    <td>25 g</td>
+                  </tr>
+                  <tr>
+                    <td>Total</td>
+                    <td>320 kcal</td>
+                    <td>27 g</td>
+                  </tr>
+                </table>
+              </td>
+              <td colspan="2">$5.00</td>
+              <td colspan="2">N/A</td>
+            </tr>
+
+            <!-- EXTRAS -->
+            <tr>
+              <td rowspan="2"><b>Extras</b></td>
+              <td>Chips & Salsa</td>
+              <td colspan="4">$2.00</td>
+            </tr>
+
+            <tr>
+              <td>Guacamole</td>
+              <td colspan="4">$1.50</td>
+            </tr>
+
+            <tr>
+              <td colspan="6">
+                <b>Average Meal Price Range: $2.00 - $6.50</b>
+              </td>
             </tr>
           </tbody>
-
-          <tfoot>
-            <tr>
-              <td colspan="3">More courses coming soon</td>
-            </tr>
-          </tfoot>
         </table>
+        <a href="#">⬆️Back to Top</a>
       </section>
 
       <hr />
 
       <!-- TRIVIA SECTION -->
       <section id="trivia">
-        <h2>HTML Trivia</h2>
+        <h2>Taco Trivia</h2>
 
         <aside>
           <details>
-            <summary>Did you know?</summary>
+            <summary>
+              When did TuteDude first appear in the United States?
+            </summary>
             <p>HTML stands for HyperText Markup Language.</p>
           </details>
         </aside>
@@ -118,15 +235,15 @@
 
       <!-- EXTRAS SECTION -->
       <section id="extras">
-        <h2>Extras</h2>
+        <h2>Media Fun</h2>
 
-        <h3>Audio</h3>
+        <h3>Listen to Taco Music</h3>
         <audio controls>
           <source src="sample.mp3" type="audio/mpeg" />
           Your browser does not support audio.
         </audio>
 
-        <h3>Video</h3>
+        <h3>Watch Taco Video</h3>
         <video controls width="300">
           <source src="sample.mp4" type="video/mp4" />
           Your browser does not support video.
@@ -137,11 +254,11 @@
 
       <!-- FEEDBACK FORM -->
       <section id="feedback">
-        <h2>Feedback Form</h2>
+        <h2>Give Us Your Feedback</h2>
 
         <form>
           <fieldset>
-            <legend>User Feedback</legend>
+            <legend>Your info</legend>
 
             <label>Name:</label><br />
             <input type="text" name="name" /><br /><br />
@@ -149,18 +266,19 @@
             <label>Email:</label><br />
             <input type="email" name="email" /><br /><br />
 
-            <label>Course Interested:</label><br />
+            <label>Favourite Taco:</label><br />
             <select>
-              <option>HTML</option>
-              <option>CSS</option>
-              <option>JavaScript</option></select
+              <option>Crunchy</option>
+              <option>Veggie</option>
+              <option>Chicken</option></select
             ><br /><br />
-
+          </fieldset>
+          <fieldset>
+            <legend>Your Message</legend>
             <label>Message:</label><br />
             <textarea rows="4" cols="30"></textarea><br /><br />
-
-            <button type="submit">Submit</button>
           </fieldset>
+          <button type="submit">Submit</button>
         </form>
       </section>
     </main>
@@ -169,9 +287,14 @@
 
     <!-- FOOTER -->
     <footer>
+      <h1>Contact Us</h1>
+      <p>
+        <i>TuteDude</i> <br />123 Taco Street <br />Taco, Town, TX 75000 <br />
+        <a href="">info@tutedude.com</a>
+      </p>
       <address>Contact us at: support@tutedude.com</address>
 
-      <p>© <time datetime="2025">2025</time> TuteDude</p>
+      <p>© <time datetime="2025">2025</time> TuteDude. All rights reserved.</p>
     </footer>
   </body>
 </html>
